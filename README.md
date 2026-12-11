@@ -1,4 +1,4 @@
-# jakke-graphics-ts
+# @jakkelab-aec/jakke-graphics-ts
 
 **jakke-graphics-ts** is a TypeScript library for advanced geometric and vector computations, designed for 2D and 3D graphics applications. It provides efficient algorithms and utilities for collision detection, line and polyline evaluation, bounding box calculations, and more.
 
@@ -18,4 +18,4 @@ Or visit https://jakkelab-aec.github.io/jakke-graphics-ts
 ## Installation
 
 ```bash
-npm install jakke-graphics-ts
+npm install @jakkelab-aec/jakke-graphics-ts
