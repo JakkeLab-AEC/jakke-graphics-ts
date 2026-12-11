@@ -8,7 +8,9 @@
         "dist"
     ],
     "scripts": {
-        "build": "node pack.config.js"
+        "build": "node pack.config.js",
+        "prepack": "tsc -p tsconfig.json",
+        "publish:github": "npm publish --registry=https://npm.pkg.github.com"
     },
     "publishConfig": {
         "access": "public",

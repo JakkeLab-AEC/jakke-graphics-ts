@@ -17,5 +17,16 @@ Or visit https://jakkelab-aec.github.io/jakke-graphics-ts
 
 ## Installation
 
+Add the following scope mapping to the consuming project's `.npmrc`:
+
+```ini
+@jakkelab-aec:registry=https://npm.pkg.github.com
+```
+
+After authenticating to GitHub Packages, install the scoped package:
+
 ```bash
 npm install @jakkelab-aec/jakke-graphics-ts
+```
+
+Releases are published to GitHub Packages with `npm run publish:github`.
